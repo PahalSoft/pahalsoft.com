@@ -69,6 +69,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     decrypted in memory only. It is written to storage only if you choose to save or share it.
   </p>
   <p>
+    <strong>Voice messages.</strong> When you record a voice message, the audio is encoded in
+    memory and is never written to storage unencrypted. It leaves your phone only as an
+    encrypted file you choose to share. A voice message you receive is played from memory, and
+    is written to storage only if you choose to save or share it.
+  </p>
+  <p>
     The encrypted messages you send travel through whichever chat app you choose to use. That
     app sees only the encrypted <code>GRB1:…</code> text, under its own privacy policy.
   </p>
@@ -77,11 +83,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p>On Android, Grabble asks for:</p>
   <ul>
     <li><strong>Camera</strong> — used only when you tap Scan QR code, to add a contact in person.</li>
+    <li><strong>Microphone</strong> (<code>RECORD_AUDIO</code>) — used only while you record a voice message. If you refuse it, everything else in Grabble still works.</li>
     <li><strong>Contacts</strong> (<code>READ_CONTACTS</code>) — optional, and off by default. It is used only for “Update names and photos from Contacts”. With it on, Grabble reads only the contact cards you linked to your Grabble contacts, by their lookup link, at most once an hour. Phone numbers are never stored. Picking a contact to link uses the system contact picker, which needs no permission.</li>
     <li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>) — to unlock Grabble with your face or fingerprint.</li>
   </ul>
   <p>
-    On iOS, Grabble asks for Camera, Face ID and Contacts access, for the same purposes.
+    On iOS, Grabble asks for Camera, Microphone, Face ID and Contacts access, for the same purposes.
   </p>
   <p>
     Grabble does not ask for the internet permission.
