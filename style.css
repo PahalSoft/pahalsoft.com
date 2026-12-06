@@ -1164,3 +1164,108 @@ footer {
   font-size: 0.92rem;
   white-space: pre;
 }
+
+/* ---------------------------------------------------------------------------
+   Grabble
+   ---------------------------------------------------------------------------
+   Palette only, like Spruce: teal from the app's own theme (Theme.swift,
+   accent #0F766E light / #4FD1C1 dark). The page uses
+   `class="mmw-page grabble-page"`. Its screenshots are wide strips of phone
+   screens, so it borrows Spruce's framed-window and gallery rules.
+   -------------------------------------------------------------------------- */
+.grabble-page {
+  --mmw-ink: #edeff2;
+  --mmw-ink-soft: #c3c8d0;
+  --mmw-accent: #4fd1c1;
+  --mmw-accent-dark: #2fb3a3;
+  --mmw-bg: #0e1013;
+  --mmw-card: rgba(23, 26, 31, 0.92);
+  --mmw-border: rgba(237, 239, 242, 0.09);
+  --mmw-surface: #12161a;
+  --mmw-gradient: radial-gradient(1200px 600px at 15% 10%, rgba(79, 209, 193, 0.18) 0%, #0e1013 55%, #0a0c0e 100%);
+  --mmw-shadow: 0 12px 24px rgba(2, 6, 6, 0.5);
+  --mmw-pill-bg: rgba(237, 239, 242, 0.08);
+}
+
+[data-bs-theme="light"] .grabble-page {
+  --mmw-ink: #14161a;
+  --mmw-ink-soft: #3d4350;
+  --mmw-accent: #0f766e;
+  --mmw-accent-dark: #115e59;
+  --mmw-bg: #f6f7f9;
+  --mmw-card: #ffffff;
+  --mmw-border: rgba(20, 22, 26, 0.1);
+  --mmw-surface: #ffffff;
+  --mmw-gradient: radial-gradient(1200px 600px at 15% 10%, #e6f4f1 0%, #f6f7f9 55%, #ffffff 100%);
+  --mmw-shadow: 0 12px 24px rgba(20, 22, 26, 0.08);
+  --mmw-pill-bg: rgba(20, 22, 26, 0.07);
+}
+
+.grabble-page .mmw-hero .badge {
+  background: rgba(79, 209, 193, 0.12);
+  color: var(--mmw-accent);
+  border-color: rgba(79, 209, 193, 0.3);
+}
+
+.grabble-page .gr-icon {
+  width: 88px;
+  height: 88px;
+  border-radius: 22px;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.35));
+}
+
+.grabble-page .gr-window {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--mmw-border);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+  background: #ffffff;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.grabble-page a.gr-window:hover {
+  transform: translateY(-4px);
+  border-color: var(--mmw-accent);
+}
+
+.grabble-page .gr-window img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.grabble-page .gr-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+}
+
+.grabble-page .gr-gallery figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--mmw-ink-soft);
+}
+
+.grabble-page .gr-feature-num {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--mmw-accent);
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+}
+
+.grabble-page .mmw-feature ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.grabble-page .mmw-feature li {
+  color: var(--mmw-ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 0.35rem;
+}
+
+.grabble-page code { color: var(--mmw-accent); }

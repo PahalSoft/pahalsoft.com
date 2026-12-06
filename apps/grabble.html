@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Analytics: off until the visitor agrees (Google Consent Mode). See /legal/privacy.html -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+                                analytics_storage: 'denied', wait_for_update: 500});
+    try { if (localStorage.getItem('ps-consent') === 'granted') gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}
+  </script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WG3VFNS8');</script>
+  <!-- End Google Tag Manager -->
+  <script src="/assets/consent.js" defer></script>
+  <title>Grabble — Private Messages Through Any Chat App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Grabble encrypts your messages with a secret word you agree with each contact, so you can send them through any chat app. No internet permission, no account, nothing sent to us.">
+
+  <meta property="og:title" content="Grabble — Private Messages Through Any Chat App">
+  <meta property="og:description" content="Agree a secret word with each contact, then send encrypted messages through any chat app. Only someone with the word can read them in Grabble. No internet permission, no account.">
+  <meta property="og:image" content="https://pahalsoft.com/assets/grabble/icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Grabble app icon: a white padlock and speech bubble on a teal tile">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pahalsoft.com/apps/grabble">
+  <meta property="og:site_name" content="PahalSoft">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://pahalsoft.com/apps/grabble">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Grabble",
+    "description": "Encrypts messages with a secret word you agree with each contact, so you can send them through any chat app. No internet permission, no account, nothing sent to PahalSoft.",
+    "applicationCategory": "CommunicationApplication",
+    "operatingSystem": "Android, iOS",
+    "softwareVersion": "0.2.0",
+    "url": "https://pahalsoft.com/apps/grabble",
+    "image": "https://pahalsoft.com/assets/grabble/icon-512.png",
+    "screenshot": "https://pahalsoft.com/assets/grabble/home-and-messages.webp",
+    "author": { "@type": "Organization", "name": "PahalSoft", "url": "https://pahalsoft.com" }
+  }
+  </script>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="mmw-page grabble-page">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WG3VFNS8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-transparent">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="/">
+      <img src="/assets/logo-invert.png" alt="PahalSoft" height="50">
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="../#apps">Apps</a></li>
+          <li class="nav-item"><a class="nav-link" href="../#blog">Updates</a></li>
+          <li class="nav-item">
+            <button id="themeToggle" class="btn btn-sm btn-outline-light rounded-pill px-3">☀️</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="mmw-hero">
+    <div class="container" data-aos="fade-up">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <img src="../assets/grabble/icon.svg" class="gr-icon mb-3" alt="Grabble app icon — a white padlock and speech bubble on a teal tile">
+          <div><span class="badge rounded-pill mb-3">For Android · iOS coming</span></div>
+          <h1 class="mmw-title fw-bold">Private messages, through any chat app.</h1>
+          <p class="mmw-subtitle mt-3">
+            Agree a secret word with each person you talk to. Grabble turns what you write into
+            an encrypted message you can send through any chat app, and only someone with the
+            same word can read it — in Grabble. The chat app, and anyone looking over its
+            shoulder, sees only a scrambled <code>GRB1:…</code> message.
+          </p>
+          <div class="mmw-cta d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-outline-dark" href="#features">How it works</a>
+          </div>
+          <div class="store-badges mt-4">
+            <a target="_blank" rel="noopener noreferrer" class="store-badge ios-badge disabled" href="" aria-label="Coming soon to App Store">
+              <div class="badge-content">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="apple-logo"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></path></svg>
+                <div class="badge-text">
+                  <span class="badge-subtitle coming-soon">Coming Soon to</span>
+                  <span class="badge-title">App Store</span>
+                </div>
+              </div>
+              <div class="coming-soon-overlay"><span>Coming Soon</span></div>
+            </a>
+            <a target="_blank" rel="noopener noreferrer" class="store-badge android-badge disabled" href="" aria-label="Coming soon to Google Play">
+              <div class="badge-content">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="play-logo"><path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path></svg>
+                <div class="badge-text">
+                  <span class="badge-subtitle coming-soon">Coming Soon to</span>
+                  <span class="badge-title">Google Play</span>
+                </div>
+              </div>
+              <div class="coming-soon-overlay"><span>Coming Soon</span></div>
+            </a>
+          </div>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <span class="mmw-pill">No internet permission</span>
+            <span class="mmw-pill">No account</span>
+            <span class="mmw-pill">Works with any chat app</span>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="gr-window">
+            <img src="../assets/grabble/home-and-messages.webp" width="1620" height="844"
+                 alt="Grabble on Android: the list of contacts, the Write to screen, and a conversation of encrypted messages with one opened to read">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mmw-metrics py-4">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <strong>Any chat app</strong>
+          <span class="text-muted">Send the encrypted message wherever you already talk</span>
+        </div>
+        <div class="col-md-4">
+          <strong>One word per contact</strong>
+          <span class="text-muted">Agreed between the two of you, kept on your phone</span>
+        </div>
+        <div class="col-md-4">
+          <strong>0 bytes sent to us</strong>
+          <span class="text-muted">No internet permission, no server, no analytics, no ads</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-6">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-semibold">How it works.</h2>
+        <p class="text-muted mt-3 mx-auto" style="max-width:640px">
+          Grabble does not replace your chat app. It sits beside it: it locks a message before
+          it goes in, and unlocks it once it comes out the other side.
+        </p>
+      </div>
+      <div class="mmw-grid">
+        <div class="mmw-feature">
+          <span class="gr-feature-num">01</span>
+          <h5>Agree a secret word</h5>
+          <p class="text-muted mb-0">Add a contact and agree a secret word with them — in person is best.</p>
+          <ul>
+            <li>Each contact has their own word</li>
+            <li>Meeting face to face? Add each other by scanning a QR code</li>
+          </ul>
+        </div>
+        <div class="mmw-feature">
+          <span class="gr-feature-num">02</span>
+          <h5>Write and send</h5>
+          <p class="text-muted mb-0">Write your message in Grabble and send the encrypted copy through any chat app.</p>
+          <ul>
+            <li>What leaves your phone is a <code>GRB1:…</code> message, not your words</li>
+            <li>Photos and files can be encrypted too</li>
+          </ul>
+        </div>
+        <div class="mmw-feature">
+          <span class="gr-feature-num">03</span>
+          <h5>The Grabble keyboard</h5>
+          <p class="text-muted mb-0">Encrypt without leaving the chat app you are typing in.</p>
+          <ul>
+            <li><strong>Encrypt</strong> replaces what you typed with the encrypted message</li>
+            <li><strong>Read copied</strong> decrypts a message you copied</li>
+            <li>No internet access, and it never stores or learns from what you type</li>
+          </ul>
+        </div>
+        <div class="mmw-feature">
+          <span class="gr-feature-num">04</span>
+          <h5>Read in Grabble</h5>
+          <p class="text-muted mb-0">Share or copy a message into Grabble and it is decrypted on your phone.</p>
+          <ul>
+            <li>Encrypted photos and files are opened in memory only, until you choose to save or share them</li>
+            <li>What you read is never stored as plain text</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="py-6 mmw-surface">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-semibold">See it.</h2>
+        <p class="text-muted mt-3">Click any of them to see it full size.</p>
+      </div>
+      <div class="gr-gallery">
+        <figure class="m-0">
+          <a class="gr-window" href="../assets/grabble/write-read-contact.webp" target="_blank" rel="noopener">
+            <img src="../assets/grabble/write-read-contact.webp" width="1620" height="844" loading="lazy" alt="Grabble writing an encrypted message, reading copied messages, and a contact's page with their secret word">
+          </a>
+          <figcaption>Write, read copied, and a contact</figcaption>
+        </figure>
+        <figure class="m-0">
+          <a class="gr-window" href="../assets/grabble/settings-and-dark.webp" target="_blank" rel="noopener">
+            <img src="../assets/grabble/settings-and-dark.webp" width="1620" height="844" loading="lazy" alt="Grabble settings, noting that Grabble has no internet access, and the app in dark mode">
+          </a>
+          <figcaption>Settings, and the dark theme</figcaption>
+        </figure>
+        <figure class="m-0">
+          <a class="gr-window" href="../assets/grabble/ios.webp" target="_blank" rel="noopener">
+            <img src="../assets/grabble/ios.webp" width="1210" height="844" loading="lazy" alt="Grabble on iPhone: contacts and a conversation in light and dark">
+          </a>
+          <figcaption>On iPhone (coming)</figcaption>
+        </figure>
+      </div>
+      <p class="text-muted small mt-4 mb-0">Design previews of Grabble 0.2.0, with example contacts.</p>
+    </div>
+  </section>
+
+  <section class="py-6">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5">
+          <h2 class="fw-semibold">Built so it has nothing to give away.</h2>
+          <p class="text-muted mt-3">
+            The easiest way to keep a secret is never to hold it. Grabble has no server and
+            no way to reach one.
+          </p>
+          <div class="mmw-steps mt-4">
+            <div class="mmw-step">
+              <div>
+                <h6 class="mb-1">No internet permission</h6>
+                <p class="mb-0 text-muted">The Android app does not ask for internet access at all, so it cannot send anything anywhere.</p>
+              </div>
+            </div>
+            <div class="mmw-step">
+              <div>
+                <h6 class="mb-1">Everything stays on your phone</h6>
+                <p class="mb-0 text-muted">Secret words, keys, contacts and history are kept on the device. Keys never leave it.</p>
+              </div>
+            </div>
+            <div class="mmw-step">
+              <div>
+                <h6 class="mb-1">No account</h6>
+                <p class="mb-0 text-muted">There is nothing to sign up for and nothing about you held by us.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="mmw-grid">
+            <div class="mmw-feature">
+              <h5>Locked behind your face or fingerprint</h5>
+              <p class="text-muted mb-0">Unlock with face, fingerprint or passcode. Choose to stay unlocked for 1, 5 or 15 minutes, or ask each time. Grabble locks when your phone locks.</p>
+            </div>
+            <div class="mmw-feature">
+              <h5>Hidden from screenshots</h5>
+              <p class="text-muted mb-0">On Android, while a decrypted message is on screen, screenshots and screen recording are blocked.</p>
+            </div>
+            <div class="mmw-feature">
+              <h5>Plain text is never stored</h5>
+              <p class="text-muted mb-0">Only encrypted messages are kept. A message is decrypted when you open it, and not written down anywhere.</p>
+            </div>
+            <div class="mmw-feature">
+              <h5>Backups you control</h5>
+              <p class="text-muted mb-0">Android's automatic backup is off for Grabble. A backup is a file you make and keep wherever you choose.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-6 mmw-surface">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="fw-semibold">About the keyboard.</h2>
+          <p class="text-muted mt-3">
+            A keyboard sees what you type, so it deserves an explanation. The Grabble keyboard
+            has no internet access. It does not store what you type and does not learn from it.
+            It reads the text field only when you tap <strong>Encrypt</strong>.
+          </p>
+          <p class="text-muted">
+            In password and other secure fields your phone always switches to its own system
+            keyboard. On iPhone, the keyboard needs Full Access only to read your Grabble
+            contacts' keys on this phone and to read a message you copied. Without Full Access it
+            still types normally.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <div class="mmw-card p-4 text-start">
+            <h5 class="fw-semibold">What Grabble asks for, and why</h5>
+            <ul class="text-muted mb-0 ps-3">
+              <li class="mb-2"><strong>Camera</strong> — only when you tap Scan QR code, to add a contact in person.</li>
+              <li class="mb-2"><strong>Contacts</strong> — optional and off by default, only for “Update names and photos from Contacts”. Picking a contact uses your phone's own picker and needs no permission.</li>
+              <li class="mb-0"><strong>Face ID or fingerprint</strong> — to unlock Grabble.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-6">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-7">
+          <h2 class="fw-semibold">Getting Grabble.</h2>
+          <p class="text-muted mt-3">
+            Grabble 0.2.0 is coming to Android first, with iPhone to follow. The other person
+            needs Grabble too, and the secret word you agreed. Keep your words safe: they are
+            stored only on your phone, so if they are lost we cannot recover them, or the
+            messages they protect.
+          </p>
+          <div class="mmw-cta d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-outline-dark" href="../legal/grabble-privacy.html">Privacy Policy</a>
+            <a class="btn btn-outline-dark" href="../#apps">All our apps</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="mmw-card p-4 text-start">
+            <h5 class="fw-semibold">At a glance</h5>
+            <ul class="text-muted mb-0 ps-3">
+              <li>Android first, iOS coming</li>
+              <li>Works alongside any chat app</li>
+              <li>No internet permission on Android</li>
+              <li>No account, no analytics, no ads</li>
+              <li>For ages 13 and over</li>
+              <li>Version 0.2.0</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-4 mmw-footer">
+    <div>© 2026 PahalSoft</div>
+    <div class="d-flex justify-content-center gap-3 mt-2">
+      <a class="text-decoration-none" href="../legal/grabble-privacy.html">Privacy Policy</a>
+      <span aria-hidden="true">•</span>
+      <a class="text-decoration-none" href="../legal/grabble-terms.html">Terms of Service</a>
+    </div>
+
+  <div class="small mt-1"><a href="/legal/privacy.html" class="text-muted">Website privacy</a> · <a href="#" class="text-muted" data-cookie-settings>Cookie settings</a></div>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="../script.js"></script>
+
+</body>
+</html>
