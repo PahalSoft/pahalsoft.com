@@ -113,6 +113,37 @@
     ]
   },
   {
+    "id": "grabble",
+    "name": "Grabble",
+    "url": "/apps/grabble",
+    "platform": "mobile",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "tagline": "Private messages, through any chat app",
+    "description": "Agree a secret word with each contact, then send encrypted messages through any chat app. Only someone with the word can read them, in Grabble. No internet permission, so nothing can leave your phone.",
+    "theme": [
+      "#0F766E",
+      "#4FD1C1"
+    ],
+    "features": [
+      "One secret word per contact",
+      "Encrypt from the Grabble keyboard",
+      "No internet permission",
+      "No account, nothing collected"
+    ],
+    "store": {
+      "ios": "#",
+      "android": "#"
+    },
+    "screenshots": [
+      "assets/grabble/home-and-messages.webp",
+      "assets/grabble/write-read-contact.webp",
+      "assets/grabble/settings-and-dark.webp"
+    ]
+  },
+  {
     "id": "spruce",
     "name": "Spruce",
     "url": "/apps/spruce",
