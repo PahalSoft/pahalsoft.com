@@ -171,5 +171,34 @@
     ],
     "download": "https://github.com/PahalSoft/spruce/releases/latest/download/spruce_all.deb",
     "price": "Free and open source"
+  },
+  {
+    "id": "brickkiln",
+    "name": "Timisha Brick Kiln",
+    "url": "/apps/brickkiln",
+    "platform": "mobile",
+    "platforms": [
+      "Android"
+    ],
+    "tagline": "The bhatta's register, on your phone",
+    "description": "Production, workers' wages and peshgi, deliveries, payments and GST for brick kilns, in Hindi, Punjabi, Urdu or English. Works without network.",
+    "theme": [
+      "#A8432A",
+      "#FFB547"
+    ],
+    "features": [
+      "Production, drying and firing",
+      "Hazri, wages and peshgi with proof",
+      "Challans, trips and customer tracking",
+      "GST bills and the season's profit"
+    ],
+    "store": {
+      "android": "#"
+    },
+    "screenshots": [
+      "assets/brickkiln/owner-home.webp",
+      "assets/brickkiln/field-today.webp",
+      "assets/brickkiln/graph.webp"
+    ]
   }
 ]
