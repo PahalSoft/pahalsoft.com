@@ -34,7 +34,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="container py-5">
   <h1 class="fw-bold mb-4">Privacy Policy</h1>
-  <p class="text-muted">Grabble · Last updated: 6 December 2026</p>
+  <p class="text-muted">Grabble · Last updated: 22 December 2026</p>
 
   <p>
     Grabble is made by PahalSoft (“we”, “our”, “us”). It encrypts messages with a secret word
@@ -57,6 +57,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><strong>Secret words and keys</strong> — the word you agreed with each contact, and the keys made from it. Keys are kept on the device only and never leave it.</li>
     <li><strong>Contacts</strong> — the names (and, if you choose, photos) you give your Grabble contacts.</li>
     <li><strong>Message history</strong> — encrypted messages only. Your messages are never stored as plain text: a message is decrypted when you open it, and that readable copy is not saved.</li>
+    <li><strong>Your Grabble PIN</strong> — not the PIN itself, but a check value made from it, along with the number and time of any wrong tries. It is never included in a backup.</li>
     <li><strong>Settings</strong> — such as how long Grabble stays unlocked.</li>
   </ul>
   <p>
@@ -85,7 +86,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><strong>Camera</strong> — used only when you tap Scan QR code, to add a contact in person.</li>
     <li><strong>Microphone</strong> (<code>RECORD_AUDIO</code>) — used only while you record a voice message. If you refuse it, everything else in Grabble still works.</li>
     <li><strong>Contacts</strong> (<code>READ_CONTACTS</code>) — optional, and off by default. It is used only for “Update names and photos from Contacts”. With it on, Grabble reads only the contact cards you linked to your Grabble contacts, by their lookup link, at most once an hour. Phone numbers are never stored. Picking a contact to link uses the system contact picker, which needs no permission.</li>
-    <li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>) — to unlock Grabble with your face or fingerprint.</li>
+    <li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>) — optional, to unlock Grabble with your face or fingerprint instead of typing your PIN.</li>
   </ul>
   <p>
     On iOS, Grabble asks for Camera, Microphone, Face ID and Contacts access, for the same purposes.
@@ -111,9 +112,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <h4 class="mt-4">5. Unlocking</h4>
   <p>
-    Grabble unlocks with your face, fingerprint or device passcode, through your phone’s own
-    system. Grabble never sees or stores your biometric data or passcode. You can choose to
-    stay unlocked for 1, 5 or 15 minutes, or to unlock each time; Grabble locks when your phone
+    Reading messages needs a 6-digit PIN that you set in Grabble. It is separate from your
+    phone’s passcode. You can also turn on your face or fingerprint, which your phone checks
+    for Grabble: Grabble never sees or stores your biometric data. Any face or fingerprint
+    already set up on the phone will then unlock it; if one is added later, Grabble asks for
+    the PIN again. If you update from a version
+    without a PIN, your phone asks for its own passcode, face or fingerprint once, before you
+    set the PIN, and Grabble never sees that passcode. You can choose not to use a PIN; then
+    anyone holding your unlocked phone can read your messages in Grabble.
+  </p>
+  <p>
+    We cannot reset a forgotten PIN. “Forgot PIN?” in the app erases everything Grabble stores
+    on your phone, after you confirm, so you can start again and restore a backup if you made
+    one.
+  </p>
+  <p>
+    You can choose to stay unlocked for 1, 5 or 15 minutes, or to unlock each time; Grabble locks when your phone
     locks. On Android, while decrypted text is on screen, Grabble blocks screenshots and screen
     recording.
   </p>
@@ -135,8 +149,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h4 class="mt-4">8. Deleting your data</h4>
   <p>
     There is no account to delete. To remove a contact and their secret word, delete the
-    contact in the app. Uninstalling Grabble removes everything it stored on your phone. A
-    backup file you saved yourself is not removed by uninstalling; delete it where you saved
+    contact in the app. “Forgot PIN?” on the unlock screen erases everything Grabble stores,
+    and uninstalling Grabble also removes everything it stored on your phone. A
+    backup file you saved yourself is not removed by either; delete it where you saved
     it. We keep no copy of anything, so there is nothing for us to delete.
   </p>
 
