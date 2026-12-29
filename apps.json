@@ -200,5 +200,33 @@
       "assets/brickkiln/field-today.webp",
       "assets/brickkiln/graph.webp"
     ]
+  },
+  {
+    "id": "weather",
+    "name": "Timisha Weather",
+    "url": "/apps/weather",
+    "platform": "mobile",
+    "platforms": [
+      "Android"
+    ],
+    "tagline": "A sky you can play with",
+    "description": "Live forecasts for the cities you choose, under an animated sky you can tap, tilt and shake. Scrub through the day, guess tomorrow's high and earn badges. No account, no location permission, no ads.",
+    "theme": [
+      "#1B4D89",
+      "#64B5F6"
+    ],
+    "features": [
+      "Hourly, 7-day, air quality and radar",
+      "Tap, tilt and shake the sky",
+      "Time travel through the forecast",
+      "Beat the forecast and earn badges"
+    ],
+    "store": {
+      "android": "#"
+    },
+    "screenshots": [
+      "assets/weather/home-night-time-travel.webp",
+      "assets/weather/storm-badge-forecast.webp"
+    ]
   }
 ]
